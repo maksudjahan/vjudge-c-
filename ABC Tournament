@@ -1,0 +1,30 @@
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+int n,i,x,y;
+cin>>n;
+int l=pow(2,n);
+int a[l],c[l];
+for(i=0;i<l;i++){
+    cin>>a[i];
+    c[i]=a[i];
+}
+int m1=a[0];
+for(int i=0;i<l/2;i++){
+    if(a[i]>=m1){
+         m1=a[i];
+         x=i;
+         }
+
+}
+int m2=a[l/2];
+for(int i=l/2;i<l;i++){
+    if(a[i]>=m2) {
+            m2=a[i];
+    y=i;
+    }
+}
+if(m1>m2) cout<<y+1<<endl;
+else cout<<x+1<<endl;
+return 0;
+}
